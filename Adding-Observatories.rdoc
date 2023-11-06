@@ -1,7 +1,9 @@
 When you first open your program there would be 4 observatories.
 You have 2 different options for adding new observatories:
 a. If you want to add new observatories you should open observatories page then click open new observatory.
+
 https://github.com/baris-guler/ObservaPy/assets/78046789/178c26be-d23f-4b37-9b5d-8211e91a18a7
+
 https://github.com/baris-guler/ObservaPy/assets/78046789/8f4fd4e1-9187-4e59-8be5-acd6e0ad5c11
 b. You can directly change 'obs.csv' file
 For adding observatories you need to know 4 variables of the observatory: 
