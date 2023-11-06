@@ -1,6 +1,6 @@
 ![image](https://github.com/baris-guler/ObservaPy/assets/78046789/fc82681f-ccde-4135-a4b4-6af3fc4440fc)
 <br>
-### Main Page
+# Main Page
 
 In the main page you can see star table which shows your stars.
 Green rows means this stars minimum can be observed on the selected date and selected observatory. By clicking them you can get its altitude graph for selected date and selected observatory. 
