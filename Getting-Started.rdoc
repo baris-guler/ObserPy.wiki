@@ -1,14 +1,14 @@
 Observapy is a python program so you need to have python 3 and theese modules:
 
-numpy
-pandas
-PyQt5
-matplotlib
-ephem
-astropy
-astroquery
-selenium
-pillow
+    numpy
+    pandas
+    PyQt5
+    matplotlib
+    ephem
+    astropy
+    astroquery
+    selenium
+    pillow
 
 this command on cmd should install them all:
     pip install numpy pandas PyQt5 matplotlib ephem astropy astroquery selenium pillow
