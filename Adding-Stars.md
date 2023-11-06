@@ -2,7 +2,7 @@ When you first open your program there would be no stars loaded.
 
 Program First creates an empty 'star.csv' file. then you can add stars by using
 a. Add Star button at the top left corner of the program
-![image](https://github.com/baris-guler/ObservaPy/assets/78046789/67a8960a-aac0-4da2-908b-6042e0ffe4da)
+![image](https://github.com/baris-guler/ObservaPy/assets/78046789/ef072980-4fed-4c3a-8b2d-0437036ceb53)
 b. Using changing its csv file directy with excel or your ide (vs code, pycharm, etc.)
 
 For adding stars you need to know 6 variables of the star:
