@@ -8,13 +8,13 @@ b. Using changing its csv file directy with excel or your ide (vs code, pycharm,
 For adding stars you need to know 6 variables of the star: <br>
 a. Star Name: This is what program shows you the name of the star. It doesn't has to be real name of the star if you don't use Tess Lightcurve or simbad  page feature. <br>
 b. ra(h): The stars right ascension with hour angle. ra(h) should be between 0:24. There are 3 true syntax you can enter ra value: <br>
-    1. simbad kind: "00 40 06"  <br>
+    1. simbad kind: "00 40 06" <br>
     2. hour kind: "00:40:06" <br>
     3. float kind: "0.66833333333" (don't recommend) <br>
 c. dec(deg): The stars declination degrees. dec(deg) should be between -90:+90. There are 3 true syntax you can enter dec value:<br>
-    1. simbad kind: "+50 13 10.62"  <br>
-    2. hour kind: "+50:13:10.62" <br>
-    3. float kind: "0.21953333333" (don't recommend) <br>
+&emsp;    1. simbad kind: "+50 13 10.62"  <br>
+&emsp;    2. hour kind: "+50:13:10.62" <br>
+&emsp;    3. float kind: "0.21953333333" (don't recommend) <br>
 d. Epoch: time of the any minimum time without 2400000 at the start <br>
     for example: 41220.315 <br>
 e. Period: Period of the star <br>
