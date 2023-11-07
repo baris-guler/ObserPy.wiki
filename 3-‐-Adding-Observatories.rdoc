@@ -11,6 +11,6 @@ b. long: Longitude of the observatory. Negative for the east positive for the we
     example: -32.779583400
 c. lat: Latitude of the observatory. Negative for south.
     example: 36.825
-d. TBZ-GMT: Timeline that observatories country using. For example +3 for Turkey. 
+d. TBZ-GMT: Timeline that observatories country using. For example "+3" for Turkey. 
     example: +3
 
