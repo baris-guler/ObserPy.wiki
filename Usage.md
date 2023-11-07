@@ -28,7 +28,7 @@ Black line shows altidute of the moon. <br>
 Green vertical lines shows 1. minimum times of the star. <br>
 Shades around mintime shows between start of the mintime and end of the mintime. <br>
 Yellow vetical lines shows 2. minimum times of the star. <br>
-Blue horizontal line shows Minimum altitude that you want to observe. (That you can change by min altitude lineedit. <br>
+Blue horizontal line shows Minimum altitude that you want to observe. You can change by min altitude lineedit. <br>
 Purple vertical lines show start of the night and end of the night. <br>
 
 ## Columns
@@ -38,3 +38,14 @@ You can change which columns to be shown at the star table.<br>
 You can change sorting mode. <br>
 In default mode it gives you observable star first then not observable ones. <br>
 In free mode you can sort it by clicking column names.
+
+## Observatories
+You can select, add or edit observatories that you have. 
+
+
+# Star Page
+![image](https://github.com/baris-guler/ObservaPy/assets/78046789/483d795e-25c4-4867-bd71-a680460c1cfe)
+By double clicking any star or selecting a star then clicking star page you can open star information page. <br>
+In this page you can see if star is visible and current period of the star for every hour that is between start date and end date. <br>
+You can edit selected star, delete it, or go to its simbad page (sometimes it bugs out) in this page. <br>
+You can also open logs for this star using this page. <br>
