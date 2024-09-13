@@ -33,6 +33,8 @@ Purple vertical lines show start of the night and end of the night. <br>
 
 ## Columns
 You can change which columns to be shown at the star table.<br>
+last log column means time after last log
+Reminder means reminder_time of the star - last log
 
 ## Sorting
 You can change sorting mode. <br>
