@@ -20,7 +20,7 @@ d. Epoch: time of the any minimum time without 2400000 at the start
 e. Period: Period of the star 
 f. Magnitude: Magnitude of the star. It does not change anything so you can just fill it with "0" or any other number 
 g. Mintime start: It is an optional variable that decides how many minutes before mintime. you should start to observe the star and how many minutes after mintime. to end it (Mintime - Mintime Start). If you want it to be default leave it empty.
-h. Reminder Time: If you are using log system you can use the reminder system. Reminder is a column that reminds you to observe the star per reminder days. basically the calculation is (reminder time - (selected date - last log date for the system))
+h. Reminder Time: If you are using log system you can use the reminder system. Reminder is a column that reminds you to observe the star per reminder days. basically the calculation is (reminder time - (selected date - last log date for the system)). You should activate Reminder column to use this featre at columns tab.
 
 After creating a new .csv file or editting old star.csv file restart the program and load the .csv file by menu->load stars
 https://github.com/baris-guler/ObservaPy/assets/78046789/8771c94a-be02-4df4-a25b-56e84fd6f1f1
